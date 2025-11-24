@@ -60,6 +60,7 @@ header .search .profile{
 }
 
 main{
+    position: relative;
     background-image: url(/images/main-bg3.jpg);
     background-position: center;
     background-repeat: no-repeat;
@@ -67,15 +68,26 @@ main{
     margin-left: 20px;
     margin-right: 20px;
 }
+
+#next{
+    position: absolute;
+    color:white;
+    font-size: 48px;
+    z-index: 99;
+   background-color: transparent;
+    border: none;
+    right: 0;
+    top:12rem;
+    cursor: pointer;
+}
 .hero-content{
-    width: 100%;
+    /* width: 100%; */
     margin-top: 50px;
     margin-left: 40px;
     display: flex;
     flex-direction: column;
     row-gap: 0;
     justify-content: left;
-    
 }
 
 .hero-content h1{
